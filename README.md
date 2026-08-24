@@ -18,13 +18,3 @@ Full-Stack Development · Machine Learning · Blockchain and Onchain Data Analyt
 🔗 **See more of my data science work:** [datascienceportfol.io/ndifreke](https://www.datascienceportfol.io/ndifreke)
 
 🔗 **My On-Chain Analytics Projects On Dune:** [Ndii on Dune](https://dune.com/ndii)
-
-
-
-
-
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Ndifreke000&theme=monokai)](https://github.com/ryo-ma/github-profile-trophy)
-
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Ndifreke000&theme=react)](https://github.com/ashutosh00710/github-readme-activity-graph)
