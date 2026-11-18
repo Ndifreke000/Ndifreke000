@@ -13,7 +13,7 @@ Full-Stack Development · Machine Learning · Blockchain and Onchain Data Analyt
 ## 📫 Contact Me
 
 🐦 **X (Twitter):** [@Ndii_Ekanem](https://x.com/Ndii_Ekanem)  
-💬 **Discord:** Yosemite00
+💬 **Discord:** Yosemite0057
 
 🔗 **See more of my data science work:** [datascienceportfol.io/ndifreke](https://www.datascienceportfol.io/ndifreke)
 
