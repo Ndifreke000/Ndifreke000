@@ -2,7 +2,7 @@
 
 I turn messy data into dashboards, models and pipelines that people can act on. I work mainly in Excel, Power BI, SQL and Python.
 
-Based in Abuja, Nigeria. Open to remote data analyst, analytics engineering and data engineering roles.
+Open to remote data analyst, analytics engineering and data engineering roles.
 
 ## Selected work
 
@@ -36,4 +36,4 @@ I also set up [Kaduna AMR Watch](https://github.com/AMR-Playbook), a team learni
 
 ## Find me
 
-[Portfolio](https://www.datascienceportfol.io/ndifreke) | [LinkedIn](https://www.linkedin.com/in/ndifreke-ekanem3101/) | [Dune](https://dune.com/ndii) | [X](https://x.com/ndii_ekanem)
+[Portfolio](https://ndifrekeekanem.github.io) | [LinkedIn](https://www.linkedin.com/in/ndifreke-ekanem3101/) | [Dune](https://dune.com/ndii) | [X](https://x.com/ndii_ekanem)
