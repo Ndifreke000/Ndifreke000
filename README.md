@@ -14,16 +14,16 @@ Indexes Stellar ledgers so anyone can query them with SQL, build dashboards and 
 **[Stellar Insights](https://github.com/Ndifreke000/stellar-insights)**
 Tells payout apps whether a Stellar payment corridor is healthy enough to pay on right now. Rust API, Next.js app, TypeScript and Python SDKs. Open source, 226 forks.
 
-**[Real-time payment fraud detection](https://github.com/Ndifreke000/Real-Time-Fraud-Anomaly-Detection-System-for-Digital-Payments)**
-Flags unusual digital payments and explains why each one was flagged. Python, FastAPI, PostgreSQL, Redis, XGBoost.
+**[AML Detection Pipeline](https://github.com/Ndifreke000/aml-detection-pipeline)**
+Finds money laundering patterns in 5 million synthetic bank payments. On days it had never seen, 99 of its top 100 alerts were laundering. Python, SQL, DuckDB, dbt, XGBoost.
 
 **Open source**
 [More than 240 pull requests merged](https://github.com/search?q=author%3ANdifreke000+type%3Apr+is%3Amerged+-user%3ANdifreke000&type=pullrequests) into over 80 projects run by other people, mostly Rust and TypeScript.
 
 ## What I am building now
 
-**[AML intelligence pipeline](https://github.com/Ndifreke000/aml-intelligence-pipeline)**
-Finding money laundering patterns in bank transactions with Airflow, BigQuery, dbt and Neo4j. In progress. The build status table in the repo shows what is done.
+**[Fraud Scoring API](https://github.com/Ndifreke000/fraud-scoring-api)**
+A prototype that scores digital payments with rules and explains each score. The models are not trained yet. Python and FastAPI.
 
 ## Tools
 
