@@ -22,11 +22,11 @@ Finds money laundering patterns in 5 million synthetic bank payments. On days it
 
 ## Five merged pull requests in data work
 
-All five are open source projects run by other people. The issues came from the Drips Wave programme.
+All five are open source projects run by other people. The issues came from the Drips Wave programme. [See each one before and after](https://ndifrekeekanem.github.io/#pulls).
 
 | Project | What I did |
 |---|---|
-| [StellarSwipe](https://github.com/AgesEmpire/StellarSwipe-Backends/pull/1393) | Made search indexing continue from where it stopped after a crash, report every record that failed, and avoid sending the same notification twice. |
+| [StellarSwipe](https://github.com/AgesEmpire/StellarSwipe-Backends/pull/1393) | Made a long re-index job save its place after every batch, so a crash does not send it back to the start. It also reports every record that failed, and stops one event sending two notifications. |
 | [VaultDAO](https://github.com/NovaGrids/VaultDAO/pull/111) | Built spending forecasts with a likely range, and alerts for unusual amounts, busy periods and new recipients. |
 | [Boxmeout](https://github.com/Netwalls/BOXMEOUT_STELLA/pull/32) | Designed the first Postgres database: 12 tables, transactions that undo themselves on failure, and 38 tests. |
 | [PrediFi](https://github.com/Web3Novalabs/predifi/pull/1416) | Added Postgres tables and indexes for faster queries, and a payout step that cannot pay the same reward twice. |
