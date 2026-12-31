@@ -22,15 +22,15 @@ Finds money laundering patterns in 5 million synthetic bank payments. On days it
 
 ## Five merged pull requests in data work
 
-Each one was merged by someone else on the project.
+All five are open source projects run by other people. The issues came from the Drips Wave programme.
 
-| Project | Year | What I did |
-|---|---|---|
-| [StellarSwipe](https://github.com/AgesEmpire/StellarSwipe-Backends/pull/1393) | 2026 | Made search indexing continue from where it stopped after a crash, report every record that failed, and avoid sending the same notification twice. |
-| [Nexus Health](https://github.com/NexusHealthAll/nexus/pull/10) | 2026 | On a team project I help run, connected a Python machine learning service to Postgres, so its models can train from database tables. The training data is synthetic. |
-| [Dupdapp](https://github.com/dupdab/dupdapp_stellar/pull/105) | 2026 | Wrote the SQL analytics for a payments service: revenue, trends, success rates and settlement times. |
-| [VaultDAO](https://github.com/NovaGrids/VaultDAO/pull/111) | 2026 | Built spending forecasts with a likely range, and alerts for unusual amounts, busy periods and new recipients. |
-| [LyricsFlip](https://github.com/songifi/lyricsflip_inventory/pull/58) | 2025 | Built a Python demand forecast with a random forest, and used it to work out when to reorder stock. It runs on sample data. |
+| Project | What I did |
+|---|---|
+| [StellarSwipe](https://github.com/AgesEmpire/StellarSwipe-Backends/pull/1393) | Made search indexing continue from where it stopped after a crash, report every record that failed, and avoid sending the same notification twice. |
+| [VaultDAO](https://github.com/NovaGrids/VaultDAO/pull/111) | Built spending forecasts with a likely range, and alerts for unusual amounts, busy periods and new recipients. |
+| [Boxmeout](https://github.com/Netwalls/BOXMEOUT_STELLA/pull/32) | Designed the first Postgres database: 12 tables, transactions that undo themselves on failure, and 38 tests. |
+| [PrediFi](https://github.com/Web3Novalabs/predifi/pull/1416) | Added Postgres tables and indexes for faster queries, and a payout step that cannot pay the same reward twice. |
+| [Xelma](https://github.com/TevaLabs/Xelma-Blockchain/pull/55) | Made the system check incoming price data, and reject it when it is more than 5 minutes old or belongs to the wrong round. |
 
 ## What I am building now
 
