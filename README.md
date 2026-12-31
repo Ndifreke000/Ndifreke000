@@ -20,17 +20,17 @@ Finds money laundering patterns in 5 million synthetic bank payments. On days it
 **Open source**
 [More than 240 pull requests merged](https://github.com/search?q=author%3ANdifreke000+type%3Apr+is%3Amerged+-user%3ANdifreke000&type=pullrequests) into over 80 projects run by other people, mostly Rust and TypeScript.
 
-## Five merged pull requests from 2026
+## Five merged pull requests in data work
 
-Each one was merged by someone who runs that project, not by me.
+Each one was merged by someone else on the project.
 
-| Project | What I did |
-|---|---|
-| [StellarSwipe](https://github.com/AgesEmpire/StellarSwipe-Backends/pull/1393) | Made search indexing continue from where it stopped after a crash, report every record that failed, and never send the same notification twice. |
-| [PrediFi](https://github.com/Web3Novalabs/predifi/pull/1416) | Added Postgres tables and indexes for faster queries, and a payout step that cannot pay the same reward twice. |
-| [Boxmeout](https://github.com/Netwalls/BOXMEOUT_STELLA/pull/32) | Designed the first Postgres database: 12 tables, transactions that undo themselves on failure, and 38 tests. |
-| [Delego](https://github.com/DelegoLabs/Delego-backend/pull/745) | Kept passwords and keys out of the database logs, and blocked webhook addresses that point at private servers. |
-| [Xelma](https://github.com/TevaLabs/Xelma-Blockchain/pull/55) | Made the system reject price data that is more than 5 minutes old or belongs to the wrong round. |
+| Project | Year | What I did |
+|---|---|---|
+| [StellarSwipe](https://github.com/AgesEmpire/StellarSwipe-Backends/pull/1393) | 2026 | Made search indexing continue from where it stopped after a crash, report every record that failed, and avoid sending the same notification twice. |
+| [Nexus Health](https://github.com/NexusHealthAll/nexus/pull/10) | 2026 | On a team project I help run, connected a Python machine learning service to Postgres, so its models can train from database tables. The training data is synthetic. |
+| [Dupdapp](https://github.com/dupdab/dupdapp_stellar/pull/105) | 2026 | Wrote the SQL analytics for a payments service: revenue, trends, success rates and settlement times. |
+| [VaultDAO](https://github.com/NovaGrids/VaultDAO/pull/111) | 2026 | Built spending forecasts with a likely range, and alerts for unusual amounts, busy periods and new recipients. |
+| [LyricsFlip](https://github.com/songifi/lyricsflip_inventory/pull/58) | 2025 | Built a Python demand forecast with a random forest, and used it to work out when to reorder stock. It runs on sample data. |
 
 ## What I am building now
 
