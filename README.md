@@ -1,8 +1,8 @@
 # Ndifreke Ekanem
 
-Data engineer working on payments and on-chain data. I take raw ledger and transaction data and turn it into something people can query, trust and act on.
+Data scientist moving into data engineering. I take messy payment and on-chain data and turn it into something people can query, trust and act on.
 
-Open to remote data engineering and analytics engineering roles.
+Open to remote data science, data engineering and analytics roles.
 
 **[See my full portfolio](https://ndifrekeekanem.github.io/)**
 
@@ -19,6 +19,18 @@ Finds money laundering patterns in 5 million synthetic bank payments. On days it
 
 **Open source**
 [More than 240 pull requests merged](https://github.com/search?q=author%3ANdifreke000+type%3Apr+is%3Amerged+-user%3ANdifreke000&type=pullrequests) into over 80 projects run by other people, mostly Rust and TypeScript.
+
+## Five merged pull requests from 2026
+
+Each one was merged by someone who runs that project, not by me.
+
+| Project | What I did |
+|---|---|
+| [StellarSwipe](https://github.com/AgesEmpire/StellarSwipe-Backends/pull/1393) | Made search indexing continue from where it stopped after a crash, report every record that failed, and never send the same notification twice. |
+| [PrediFi](https://github.com/Web3Novalabs/predifi/pull/1416) | Added Postgres tables and indexes for faster queries, and a payout step that cannot pay the same reward twice. |
+| [Boxmeout](https://github.com/Netwalls/BOXMEOUT_STELLA/pull/32) | Designed the first Postgres database: 12 tables, transactions that undo themselves on failure, and 38 tests. |
+| [Delego](https://github.com/DelegoLabs/Delego-backend/pull/745) | Kept passwords and keys out of the database logs, and blocked webhook addresses that point at private servers. |
+| [Xelma](https://github.com/TevaLabs/Xelma-Blockchain/pull/55) | Made the system reject price data that is more than 5 minutes old or belongs to the wrong round. |
 
 ## What I am building now
 
